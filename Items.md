@@ -223,7 +223,7 @@ Obtain item, used to craft sheetrock.
 
 ![icon](img)
 ### Paint Bucket
-Used to apply color to [Paint Roller](#Paint%20Roller).
+Used to apply color to [Paint Roller](#Paint-Roller).
 #### Obtain
 ![recipe](https://raw.githubusercontent.com/legopitstop/Construction-Block-Mods/main/.github/ASSETS/recipes/paint_bucket.png)
 
