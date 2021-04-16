@@ -5,13 +5,15 @@
 [Back to top](#)
 
 ## List of all Items
+***
 
-![missing](img)
-
+![icon](img)
 ### Chains
-#### Use
 Block item, Chain items will place their block counterpart.
-
+#### Obtain
+![recipe](https://raw.githubusercontent.com/legopitstop/Construction-Block-Mods/main/.github/ASSETS/recipes/wooden_chains.png)
+![recipe](https://raw.githubusercontent.com/legopitstop/Construction-Block-Mods/main/.github/ASSETS/recipes/metal_chains.png)
+![recipe](https://raw.githubusercontent.com/legopitstop/Construction-Block-Mods/main/.github/ASSETS/recipes/wax_copper_chains.png)
 #### Types
 - Acacia Chain
 - Birch Chain
@@ -34,13 +36,13 @@ Block item, Chain items will place their block counterpart.
     - Weathered Copper Chain
 
 [Back to top](#)
+***
 
-![missing](img)
-
+![icon](img)
 ### Brick
-#### Use
-Recipe item used to craft brick blocks.
-
+Obtain item used to craft brick blocks.
+#### Obtain
+![missing]()
 #### Types
 - Black Brick
 - Blue Brick
@@ -60,13 +62,13 @@ Recipe item used to craft brick blocks.
 - Yellow Brick
 
 [Back to top](#)
+***
 
-![missing](img)
-
+![icon](img)
 ### Glowstone Dust
-#### Use
-Recipe item used to craft a glowstone block.
-
+Obtain item used to craft a glowstone block.
+#### Obtain
+![missing0]()
 #### Types
 - Black Glowstone Dust
 - Blue Glowstone Dust
@@ -86,13 +88,13 @@ Recipe item used to craft a glowstone block.
 - Yellow Glowstone Dust
 
 [Back to top](#)
+***
 
-![missing](img)
-
+![icon](img)
 ### Paint Roller
-#### Use
-Recipe item, tool, used to craft the different colored blocks.
-
+Obtain item, tool, used to craft the different colored blocks.
+#### Obtain
+![missing]()
 #### Types
 - Paint Roller
 - Black Paint Roller
@@ -113,13 +115,13 @@ Recipe item, tool, used to craft the different colored blocks.
 - Yellow Paint Roller
 
 [Back to top](#)
+***
 
-![missing](img)
-
+![icon](img)
 ### Paper
-#### Use
-Recipe item, used to craft paper blocks.
-
+Obtain item, used to craft paper blocks.
+#### Obtain
+![missing0]()
 #### Types
 - Black Paper
 - Blue Paper
@@ -139,13 +141,13 @@ Recipe item, used to craft paper blocks.
 - Yellow Paper
 
 [Back to top](#)
+***
 
-![missing](img)
-
+![icon](img)
 ### Nugget
-#### Use
-Recipe item, used to craft other items.
-
+Obtain item, used to craft other items.
+#### Obtain
+![recipe](https://raw.githubusercontent.com/legopitstop/Construction-Block-Mods/main/.github/ASSETS/recipes/nuggets.png)
 #### Types
 - Copper Nugget
 - Diamond Nugget
@@ -154,13 +156,13 @@ Recipe item, used to craft other items.
 - Ruby Nugget
 
 [Back to top](#)
+***
 
-![missing](img)
-
+![icon](img)
 ### Stick
-#### Use
-Recipe item, used to craft other items.
-
+Obtain item, used to craft other items.
+#### Obtain
+![recipe](https://raw.githubusercontent.com/legopitstop/Construction-Block-Mods/main/.github/ASSETS/recipes/metal_sticks.png)
 #### Types
 - Copper Stick
 - Diamond Stick
@@ -171,13 +173,13 @@ Recipe item, used to craft other items.
 - Ruby Stick
 
 [Back to top](#)
+***
 
-![missing](img)
-
+![icon](img)
 ### Hammer
-#### Use
 Hammers currently have no use.
-
+#### Obtain
+![recipe](https://raw.githubusercontent.com/legopitstop/Construction-Block-Mods/main/.github/ASSETS/recipes/hammers.png)
 #### Types
 - Diamond Hammer
 - Golden Hammer
@@ -188,51 +190,77 @@ Hammers currently have no use.
 
 [Back to top](#)
 
-### Other
+***
+![icon](img)
+### Globe Banner Pattern
+Crafting item.
+#### Obtain
+[Back to top](#)
+***
 
-![missing](img)
+![icon](img)
+### Gypsum Dust
+Obtain item, used to craft gypsum block.
+#### Obtain
+[Back to top](#)
+***
 
-#### Globe Banner Pattern
-- Use: Crafting item.
+![icon](img)
+### Jackhammer
+No use.
+#### Obtain
+[Back to top](#)
+***
 
-![missing](img)
+![icon](img)
+### Nail
+Obtain item, used to craft sheetrock.
+#### Obtain
+![recipe](https://raw.githubusercontent.com/legopitstop/Construction-Block-Mods/main/.github/ASSETS/recipes/nail.png)
 
-#### Gypsum Dust
-- Use: Recipe item, used to craft gypsum block.
+[Back to top](#)
+***
 
-![missing](img)
+![icon](img)
+### Paint Bucket
+Used to apply color to [Paint Roller](#Paint%20Roller).
+#### Obtain
+![recipe](https://raw.githubusercontent.com/legopitstop/Construction-Block-Mods/main/.github/ASSETS/recipes/paint_bucket.png)
 
-#### Jackhammer
-- Use: No use.
+[Back to top](#)
+***
 
-![missing](img)
+![icon](img)
+### Sandpaper
+Obtain item, used to craft smooth planks.
+#### Obtain
+![recipe](https://raw.githubusercontent.com/legopitstop/Construction-Block-Mods/main/.github/ASSETS/recipes/sandpaper.png)
 
-#### Nail
-- Use: Recipe item, used to craft sheetrock.
+[Back to top](#)
+***
 
-![missing](img)
+![icon](img)
+### Sheetrock Panel
+Obtain item, used to craft sheetrock.
+#### Obtain
+![recipe](https://raw.githubusercontent.com/legopitstop/Construction-Block-Mods/main/.github/ASSETS/recipes/sheetrock_panel.png)
 
-#### Paint Bucket
-- Use: Used to apply color to [Paint Roller](#Paint%20Roller).
+[Back to top](#)
+***
 
-![missing](img)
+![icon](img)
+### Wet Sandpaper
+Obtain item, used to craft smooth metal
+#### Obtain
+![recipe](https://raw.githubusercontent.com/legopitstop/Construction-Block-Mods/main/.github/ASSETS/recipes/wet_sandpaper.png)
 
-#### Sandpaper
-- Use: Recipe item, used to craft smooth planks.
+[Back to top](#)
+***
 
-![missing](img)
-
-#### Sheetrock Panel
-- Use: Recipe item, used to craft sheetrock.
-
-![missing](img)
-
-#### Wet Sandpaper
-- Use: Recipe item, used to craft smooth metal
-
-![missing](img)
-
-#### Wrench
-- Use: No use.
+![icon](img)
+### Wrench
+No use.
+#### Obtain
+![recipe](https://raw.githubusercontent.com/legopitstop/Construction-Block-Mods/main/.github/ASSETS/recipes/wrench.png)
 
 [Back to top](#)
