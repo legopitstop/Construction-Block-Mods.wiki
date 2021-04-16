@@ -1,3 +1,5 @@
+NOTE: Screenshot images are in the working.
+
 ## Supported Editions
 - [Forge Edition](Editions#Forge%20Edition "open `forge_edition`")
 - [Addon Edition](Editions#Addon%20Edition "open `addon_edition`")
@@ -12,7 +14,7 @@ Building decor block.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab
+- Block Types: stairs, slabs, vertical slab
 - Drops:
     - item x1
 #### Obtain
@@ -44,7 +46,7 @@ Building decor block.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab
+- Block Types: stairs, slabs, vertical slab
 - Blockstates: rotation
 #### Obtain
 ![recipe](https://raw.githubusercontent.com/legopitstop/Construction-Block-Mods/main/.github/ASSETS/recipes/beams.png)
@@ -73,7 +75,7 @@ Building decor block.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab
+- Block Types: stairs, slabs, vertical slab
 - Drops:
     - books x1
 #### Obtain
@@ -112,7 +114,7 @@ Building decor block.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab
+- Block Types: stairs, slabs, vertical slab
 - Drops:
     - item x1
 #### Obtain
@@ -144,7 +146,7 @@ Building decor block.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab
+- Block Types: stairs, slabs, vertical slab
 - Drops:
     - item x1
 #### Obtain
@@ -192,7 +194,7 @@ Building decor block.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab
+- Block Types: stairs, slabs, vertical slab
 - Drops:
     - item x1
 #### Obtain
@@ -224,7 +226,7 @@ Building decor block.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab,
+- Block Types: stairs, slabs, vertical slab,
 - Blockstate: direction
 - Drops:
     - [Chain item](https://github.com/legopitstop/Construction-Block-Mods/wiki/Items#chains) x1
@@ -260,7 +262,7 @@ Building decor block.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab
+- Block Types: stairs, slabs, vertical slab
 - Drops:
     - item x1
 #### Obtain
@@ -292,7 +294,7 @@ Building decor block.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab
+- Block Types: stairs, slabs, vertical slab
 - Drops:
     - item x1
 #### Obtain
@@ -324,7 +326,7 @@ Building decor block.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab
+- Block Types: stairs, slabs, vertical slab
 - Blockstate: direction
 - Drops:
     - item x1
@@ -357,20 +359,20 @@ Building decor block. Clicking opens crafting table UI.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab
+- Block Types: stairs, slabs, vertical slab
 - Drops:
     - item x1
 #### Obtain
 ![recipe](https://raw.githubusercontent.com/legopitstop/Construction-Block-Mods/main/.github/ASSETS/recipes/crafting_stations.png)
 #### Types
-- Acacia Crafiting Station
-- Birch Crafiting Station
-- Crimson Crafiting Station
-- Dark Oak Crafiting Station
-- Jungle Crafiting Station
-- Oak Crafiting Station
-- Spruce Crafiting Station
-- Warped Crafiting Station
+- Acacia Crafting Station
+- Birch Crafting Station
+- Crimson Crafting Station
+- Dark Oak Crafting Station
+- Jungle Crafting Station
+- Oak Crafting Station
+- Spruce Crafting Station
+- Warped Crafting Station
 
 [Back to top](#)
 ***
@@ -381,7 +383,7 @@ Building decor block. Clicking opens crafting table UI.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab
+- Block Types: stairs, slabs, vertical slab
 - Drops:
     - item x1
 #### Obtain
@@ -413,7 +415,7 @@ Building decor block.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab
+- Block Types: stairs, slabs, vertical slab
 - Drops:
     - item x1
 #### Obtain
@@ -445,7 +447,7 @@ Building decor block.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab
+- Block Types: stairs, slabs, vertical slab
 - Drops:
     - item x1
 #### Obtain
@@ -477,7 +479,7 @@ Building decor block.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab
+- Block Types: stairs, slabs, vertical slab
 - Drops:
     - item x1
 #### Obtain
@@ -494,7 +496,7 @@ Building decor block.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab
+- Block Types: stairs, slabs, vertical slab
 - Drops:
     - item x1
 #### Obtain
@@ -526,7 +528,7 @@ Building decor block.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab
+- Block Types: stairs, slabs, vertical slab
 - Drops:
     - item x1
 #### Obtain
@@ -638,7 +640,7 @@ Building decor block.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab
+- Block Types: stairs, slabs, vertical slab
 - Drops:
     - item x1
 #### Obtain
@@ -666,11 +668,11 @@ Building decor block.
 
 ![icon](img)
 ### Grass Block
-Building decor block. Useing a shovel will flatten it converting it to dirt path.
+Building decor block. Using a shovel will flatten it converting it to the dirt path.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab
+- Block Types: stairs, slabs, vertical slab
 - Drops:
     - item x1
 #### Obtain
@@ -702,7 +704,7 @@ Building decor block.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab
+- Block Types: stairs, slabs, vertical slab
 - Drops:
     - item x1
 #### Obtain
@@ -727,7 +729,7 @@ Building decor block.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab
+- Block Types: stairs, slabs, vertical slab
 - Drops:
     - item x1
 #### Obtain
@@ -752,7 +754,7 @@ Building decor block.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab
+- Block Types: stairs, slabs, vertical slab
 - Blockstate: direction
 - Drops:
     - item x1
@@ -770,7 +772,7 @@ Holds liquids. water, lava, or milk.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab,
+- Block Types: stairs, slabs, vertical slab,
 - Blockstate: direction, level, full, liquid_type
 - Drops:
     - item x1
@@ -803,7 +805,7 @@ Building decor block.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab
+- Block Types: stairs, slabs, vertical slab
 - Drops:
     - item x1
 #### Obtain
@@ -835,7 +837,7 @@ Building decor block.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab
+- Block Types: stairs, slabs, vertical slab
 - Drops:
     - item x1
 #### Obtain
@@ -867,7 +869,7 @@ Building decor block.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab
+- Block Types: stairs, slabs, vertical slab
 - Drops:
     - item x1
 #### Obtain
@@ -891,7 +893,7 @@ Building decor block. When clicked on it will light up.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab
+- Block Types: stairs, slabs, vertical slab
 - Blockstate: lit
 - Drops:
     - item x1
@@ -924,7 +926,7 @@ Building decor block.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab
+- Block Types: stairs, slabs, vertical slab
 - Drops:
     - item x1
 #### Obtain
@@ -948,7 +950,7 @@ Building decor block.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab
+- Block Types: stairs, slabs, vertical slab
 - Drops:
     - item x1
 #### Obtain
@@ -980,7 +982,7 @@ Building decor block.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab
+- Block Types: stairs, slabs, vertical slab
 - Drops:
     - item x1
 #### Obtain
@@ -1013,7 +1015,7 @@ Building decor block.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab
+- Block Types: stairs, slabs, vertical slab
 - Drops:
     - item x1
 #### Obtain
@@ -1045,7 +1047,7 @@ Building decor block.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab
+- Block Types: stairs, slabs, vertical slab
 - Drops:
     - item x1
 #### Obtain
@@ -1067,7 +1069,7 @@ Building decor block.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab
+- Block Types: stairs, slabs, vertical slab
 - Drops:
     - item x1
 #### Obtain
@@ -1091,7 +1093,7 @@ Building decor block.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab
+- Block Types: stairs, slabs, vertical slab
 - Drops:
     - item x1
 #### Obtain
@@ -1124,7 +1126,7 @@ Building decor block.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab
+- Block Types: stairs, slabs, vertical slab
 - Drops:
     - item x1
 #### Obtain
@@ -1157,7 +1159,7 @@ Building decor block.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab
+- Block Types: stairs, slabs, vertical slab
 - Drops:
     - item x1
 #### Obtain
@@ -1189,7 +1191,7 @@ Building decor block.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab
+- Block Types: stairs, slabs, vertical slab
 - Drops:
     - item x1
 #### Obtain
@@ -1206,7 +1208,7 @@ Building decor block.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab
+- Block Types: stairs, slabs, vertical slab
 - Blockstete: direction, letter
 - Drops:
     - [Wall Letter Item](https://github.com/legopitstop/Construction-Block-Mods/wiki/Items#) x1
@@ -1224,7 +1226,7 @@ Building decor block.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab
+- Block Types: stairs, slabs, vertical slab
 - Blockstate: direction
 - Drops:
     - item x1
@@ -1257,7 +1259,7 @@ Building decor block.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab
+- Block Types: stairs, slabs, vertical slab
 - Drops:
     - item x1
 #### Obtain
@@ -1272,7 +1274,7 @@ Building decor block.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab
+- Block Types: stairs, slabs, vertical slab
 - Drops:
     - item x1
 #### Obtain
@@ -1287,7 +1289,7 @@ Building decor block.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab
+- Block Types: stairs, slabs, vertical slab
 - Drops:
     - item x1
 #### Obtain
@@ -1302,7 +1304,7 @@ Building decor block.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab
+- Block Types: stairs, slabs, vertical slab
 - Drops:
     - item x1
 #### Obtain
@@ -1317,7 +1319,7 @@ Building decor block.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab
+- Block Types: stairs, slabs, vertical slab
 - Drops:
     - [Gypsum Dust](https://github.com/legopitstop/Construction-Block-Mods/wiki/Items#gypsum-dust) x4
 #### Obtain
@@ -1334,7 +1336,7 @@ Building decor block.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab
+- Block Types: stairs, slabs, vertical slab
 - Drops:
     - item x1
 #### Obtain
@@ -1349,7 +1351,7 @@ Building decor block.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab
+- Block Types: stairs, slabs, vertical slab
 - Drops:
     - [Nail](https://github.com/legopitstop/Construction-Block-Mods/wiki/Items#nail) x1
 #### Obtain
@@ -1364,7 +1366,7 @@ Building decor block. Used to apply paint to [Paint Roller](https://github.com/l
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab
+- Block Types: stairs, slabs, vertical slab
 - Blockstate: direction, level, color
 - Drops:
     - [Paint Bucket](https://github.com/legopitstop/Construction-Block-Mods/wiki/Items#paint-bucket) x1
@@ -1376,11 +1378,11 @@ See [Paint Bucket](https://github.com/legopitstop/Construction-Block-Mods/wiki/I
 
 ![icon](img)
 ### Redstone Lamp Off
-Building decor block. Permently off.
+Building decor block. Permanently off.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab
+- Block Types: stairs, slabs, vertical slab
 - Drops:
     - item x1
 #### Obtain
@@ -1391,11 +1393,11 @@ Building decor block. Permently off.
 
 ![icon](img)
 ### Redstone Lamp On
-Building decor block. Permently on.
+Building decor block. Permanently on.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab
+- Block Types: stairs, slabs, vertical slab
 - Drops:
     - item x1
 #### Obtain
@@ -1410,7 +1412,7 @@ Building decor block.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab
+- Block Types: stairs, slabs, vertical slab
 - Drops:
     - item x1
 #### Obtain
@@ -1421,11 +1423,11 @@ Building decor block.
 
 ![icon](img)
 ### Sea Lantern Off
-Building decor block. Permently off.
+Building decor block. Permanently off.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab
+- Block Types: stairs, slabs, vertical slab
 - Drops:
     - item x1
 #### Obtain
@@ -1440,7 +1442,7 @@ Building decor block.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab
+- Block Types: stairs, slabs, vertical slab
 - Blockstate: direction
 - Drops:
     - item x1
@@ -1456,7 +1458,7 @@ Building decor block.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab
+- Block Types: stairs, slabs, vertical slab
 - Blockstate: direction
 - Drops:
     - item x1
@@ -1472,7 +1474,7 @@ Building decor block.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab
+- Block Types: stairs, slabs, vertical slab
 - Drops:
     - item x1
 #### Obtain
@@ -1488,7 +1490,7 @@ Building decor block.
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
-- Block Types: stairs, slabs, vertial slab
+- Block Types: stairs, slabs, vertical slab
 - Drops:
     - item x1
 #### Obtain
