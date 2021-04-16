@@ -10,7 +10,7 @@ SOON!
 
 {img}
 
-#### <Name>
+#### Name
 - Destroy Time: 0.0
 - Explosion Resistance: 0.0
 - Breakonpush: true
