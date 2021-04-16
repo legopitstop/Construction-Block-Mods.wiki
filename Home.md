@@ -1,4 +1,3 @@
-# Construction Blocks
 Construction Blocks is a mod by [Legopitstop]() that adds many types of blocks that you can use to decorate, or build your world.
 
 ## Table Of Contents
