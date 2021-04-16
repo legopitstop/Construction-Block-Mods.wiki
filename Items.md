@@ -5,7 +5,6 @@
 [Back to top](#)
 
 ## List of all Items
-***
 
 ![icon](img)
 ### Chains
