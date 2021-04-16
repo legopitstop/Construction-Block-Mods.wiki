@@ -8,11 +8,7 @@ This page is planned to be reformatted in the future.
 
 [Back to top](#)
 
-### List of all Food Items
-SOON!
-
-[Back to top](#)
-### List of all Ingredient Items
+### List of all Items
 SOON!
 
 [Back to top](#)
